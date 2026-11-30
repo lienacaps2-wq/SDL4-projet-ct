@@ -8,9 +8,9 @@ made for fun in vn
 
 **Installation**
 
-1.download the file below (the wuhb or rpx files) (.wuhb or .rpx it almost the same but kinda different)
+1.Download the file below (the wuhb or rpx files) (.wuhb or .rpx it almost the same but kinda different)
 
-2.place the file into 
+2.Place the file into 
 sd:/wiiu/apps/
 
 **Using SDL4 project**
