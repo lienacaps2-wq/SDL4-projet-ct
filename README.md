@@ -9,14 +9,18 @@ made for fun in vn
 **Installation**
 
 1.download the file below (the wuhb or rpx files) (.wuhb or .rpx it almost the same but kinda different)
+
 2.place the file into 
 sd:/wiiu/apps/
 
 **Using SDL4 project**
 
 1.Launch SDL4 project from the wii u menu or any other way
+
 2.Browse the .mp4 file you want to play on the wii u using the fransio browse already inside the SLD4 project
+
 3.click the .mp4 file you wanted to play and done
+
 
 **Features**
 
@@ -30,13 +34,20 @@ sd:/wiiu/apps/
 **what the difference between càfemp and SDL4 project?**
 
 - SDL4 project provide better audio and no late audio
+  
 - But the càfemc have smoother playback (you should use càfemc instead of SDL4 project, càfemc provide more stable and feature)
+  
 
 **Credits**
 
 - Thanks to BP OS official corporation for helping me making this.
+  
 - Special thank to khoijaykzl_50071 and all of my friend
+  
 - DevkitPro  : https://github.com/devkitPro/wut
+  
 - FFmpeg Wii U Configure Script by GaryOderNichts : https://github.com/GaryOderNichts/FFmpeg-wiiu/blob/master/configure-wiiu
+  
 - Wii U Toolchain (WUT) : https://github.com/devkitPro/wut
+  
 - Msys2 : https://www.msys2.org/ 
