@@ -39,4 +39,4 @@ sd:/wiiu/apps/
 - DevkitPro  : https://github.com/devkitPro/wut
 - FFmpeg Wii U Configure Script by GaryOderNichts : https://github.com/GaryOderNichts/FFmpeg-wiiu/blob/master/configure-wiiu
 - Wii U Toolchain (WUT) : https://github.com/devkitPro/wut
-- Msys2  ( i love msys2) : https://www.msys2.org/ 
+- Msys2 : https://www.msys2.org/ 
