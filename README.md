@@ -19,7 +19,7 @@ sd:/wiiu/apps/
 
 2.Browse the .mp4 file you want to play on the wii u using the fransio browse already inside the SLD4 project
 
-3.click the .mp4 file you wanted to play and done
+3.Click the .mp4 file you wanted to play and done
 
 
 **Features**
